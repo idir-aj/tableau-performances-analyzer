@@ -1,4 +1,4 @@
-# Tableau Performance Analyzer
+# WIP - Tableau Performance Analyzer
 
 This project helps analyze Tableau workbook performance using:
 - a workbook in `.twb` format
